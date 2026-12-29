@@ -1,10 +1,10 @@
-# Z-Drive Notes
+# Rawa Notes
 
 ```
-zdrive
+rawa
 ```
 
-This set of notes and the Z-Drive tool will serve as a place I will store all of
+This set of notes and the Rawa tool will serve as a place I will store all of
 my notes pertaining to the tools I use regularly.
 
 ## Config
@@ -12,7 +12,7 @@ my notes pertaining to the tools I use regularly.
 The config for this tool resides at the following path by default.
 
 ```
-~/.config/zdrive/config
+~/.config/rawa/config
 ```
 
 - Uses `key = value` format
@@ -21,22 +21,22 @@ The config for this tool resides at the following path by default.
 #### Config Fields
 
 This is the only mandatory field. It specifies where the note directory is and what
-will be used for your install of zdrive.
+will be used for your install of rawa.
 
-## Example `~/.config/zdrive/config`
+## Example `~/.config/rawa/config`
 
 ```ini
 # Required
-note-location = ~/notes/zdrive              # File path
+note-location = ~/notes/rawa                # File path
 
 # Optional
 editor = nvim                               # Editor of choice
-template = ~/.config/zdrive/template.md     # File path
+template = ~/.config/rawa/template.md       # File path
 show-categories = true                      # true / false
 sort = title                                # "title" / "filename"
 ```
 
-## Optional Template File (`~/.config/zdrive/template.md`)
+## Optional Template File (`~/.config/rawa/template.md`)
 
 Supported placeholders (all optional):
 - `{{title}}` — note name you entered
